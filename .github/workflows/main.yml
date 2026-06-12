@@ -1,0 +1,13 @@
+name: shivam shukla
+
+on: 
+  push: 
+      branches: [main]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Great
+        run: echo "hello ji"
